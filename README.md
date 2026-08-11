@@ -1,13 +1,12 @@
 # CB Rider — Auth Bridge
 
-Páginas puente de autenticación para la app de escritorio **CB Rider** (Tauri).
-Diseñadas para alojarse en Vercel y recibir redirecciones de Supabase Auth.
+Página puente de autenticación para la app de escritorio **CB Rider** (Tauri).
+Diseñada para alojarse en Vercel y recibir redirecciones de Supabase Auth.
 
-## Rutas
+## Ruta
 
 | Ruta | Propósito |
 |------|-----------|
-| `/auth/verify-email` | Pantalla de espera tras registro email/password |
 | `/auth/desktop-callback` | Callback tras verificar email u OAuth Google → deep link a la app |
 
 ## Desarrollo local

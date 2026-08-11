@@ -77,7 +77,7 @@ export default function DesktopCallbackPage() {
             <button
               type="button"
               onClick={handleOpenApp}
-              className="group relative w-full overflow-hidden rounded-2xl bg-[#ef4444] px-6 py-4 font-display text-lg font-bold tracking-wide text-white shadow-[0_12px_32px_rgba(239,68,68,0.35)] transition duration-200 hover:bg-[#dc2626] hover:shadow-[0_16px_40px_rgba(239,68,68,0.45)] active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ef4444]"
+              className="group relative w-full overflow-hidden rounded-2xl bg-[#ef4444] px-6 py-4 font-display text-lg font-bold tracking-wide text-white transition duration-200 hover:bg-[#dc2626] active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ef4444]"
             >
               <span className="relative z-10 inline-flex items-center justify-center gap-2">
                 Abrir CB Rider
